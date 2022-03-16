@@ -17,6 +17,16 @@ The Android Studio project can build and run, but got error of that symbol or me
  - Kotlin: 1.3.72
 
 ## References
+ - [Java project with Gradle in IntelliJ IDEA: cannot resolve symbol 'google' but project compiles](https://stackoverflow.com/questions/24600804/java-project-with-gradle-in-intellij-idea-cannot-resolve-symbol-google-but-pr)
+   - sync proj with gradle files.
+   - not work for me.
+ - [Android Studio 出现“Cannot resolve symbol” 解决办法](https://blog.csdn.net/WuLex/article/details/83414031)
+   - Invalidate caches / restart
+   - sync proj with gradle files.
+   - comment out dependencies libs -> sync -> uncomment -> sync
+   - modify dependencies libs version -> sync
+   - delete /username/.gradle folder
+   - none of the above approaches works for me.
  - 
 
 ## Solutions
