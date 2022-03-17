@@ -34,8 +34,13 @@ This happened when using `com.android.build.gradle.internal.dsl.ProductFlavor` i
  - Update [Android Gradle Plugin version](https://developer.android.com/studio/releases/gradle-plugin)
    - update from 3.2.1 to 3.3.3
    <br/>=> not work for me.
+ - Remove the type casting to ProductFlavor.
+   - When def productFlavor variables, it does not need type casting, still work fine.
+   <br/>=> **It works!**
 
-## Solution
+## Solutions
 
  - comment out dependencies libs -> sync -> uncomment -> sync
    - Comment out `import com.android.build.gradle.internal.dsl.ProductFlavor` and sync, then uncomment code and sync again. Ta-da! the error just disappear.
+ - Remove the type casting to ProductFlavor.
+   - When def productFlavor variables, it does not need type casting, still work fine.
