@@ -1,4 +1,4 @@
-## Message
+## Messages
 Cannot resolve symbol 'somePackage'<br/>
 Cannot resolve method 'getResources' in 'SomeActivity'
 
