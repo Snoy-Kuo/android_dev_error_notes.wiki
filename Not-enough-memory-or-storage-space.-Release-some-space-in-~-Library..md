@@ -1,6 +1,6 @@
 ## Description
 
-When a Mac is new, it run super smooth. When it used for program dev, two or three years  later. It becomes hard to use. Filled with cache and unused files. I cleaned up these dirs: "~/Documents", "~/Downloads",  "~/Desktop". But still hard to get more than 10 GB. Ok, let's check if we can release some space in ~/Library.
+When a Mac is new, it run super smooth. When it used for program dev, two or three years  later. It becomes hard to use. Filled with cache and unused files. I cleaned up these dirs: `~/Documents`, `~/Downloads`,  `~/Desktop`. But still hard to get more than 10 GB. Ok, let's check if we can release some space in ~/Library.
 
 ## Dev env
 
