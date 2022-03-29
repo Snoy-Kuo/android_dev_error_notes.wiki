@@ -30,4 +30,6 @@ I cannot build the Android Studio project with above message on Jenkins.
 
 ## Solutions
 
- - not found yet.
+ - The DevOps helped me install JDK 11 in the node where Build Job runs. Then I update the JAVA_HOME env var temporarily in my building script. This works for me. 
+   - If you use a Freestyle Job, you can add `export JAVA_HOME=your_jdk11_path` in the building script.
+   - If you use a Declarative Pipeline Job, you can add `JAVA_HOME='your_jdk11_path'` in the environment section.
